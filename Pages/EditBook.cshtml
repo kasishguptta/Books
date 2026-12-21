@@ -1,0 +1,65 @@
+﻿@page
+@model Books.Pages.EditBookModel
+
+<style>
+    body {
+        background-color: lightblue;
+        font-family: Arial;
+        color: black;
+    }
+
+    h2 {
+        text-align: center;
+        color: darkred;
+    }
+
+    form {
+        width: 400px;
+        margin: auto;
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    input {
+        width: 95%;
+        padding: 8px;
+        margin: 8px 0;
+    }
+
+    button {
+        background-color: darkblue;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+    }
+</style>
+
+<h2>Edit Book Details</h2>
+
+<form method="post">
+
+    <label>ID No</label>
+    <input asp-for="ID" readonly />
+
+    <label>Cust Name</label>
+    <input asp-for="CustNm" />
+
+    <label>Gender</label>
+    <input asp-for="Gender" />
+
+    <label>Book Order</label>
+    <input asp-for="Book" />
+
+    <label>Bill Total</label>
+    <input asp-for="Total" />
+
+    <button type="submit">Update</button>
+
+    <a href="/Library">Cancel</a> <!-- At 06:05 pm - 17/12/26-->
+
+</form>
+
+@{
+}
